@@ -1,0 +1,9 @@
+username,department,role,mfa_enabled,last_login,password_last_set,status
+agarcia,IT,admin,yes,2026-11-28,2026-10-15,active
+bchen,Finance,user,no,2026-11-30,2026-09-20,active
+dpatel,Marketing,admin,no,2026-11-25,2026-08-30,active
+ejohnson,HR,user,yes,2026-06-02,2026-05-10,active
+fnguyen,Operations,user,yes,2026-11-29,2025-09-01,active
+gsmith,Finance,admin,yes,2026-03-14,2025-12-01,disabled
+hlee,Marketing,user,yes,2026-11-27,2026-10-05,active
+temp01,Operations,user,no,,2026-01-15,active
